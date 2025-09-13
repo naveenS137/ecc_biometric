@@ -94,6 +94,7 @@ class _RegisterPageState extends State<RegisterPage> {
               controller: _nameController,
               decoration: const InputDecoration(
                 labelText: 'Name',
+                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 20),

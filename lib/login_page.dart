@@ -99,6 +99,7 @@ class _LoginPageState extends State<LoginPage> {
               controller: _idController,
               decoration: const InputDecoration(
                 labelText: 'User ID',
+                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 20),
@@ -106,6 +107,7 @@ class _LoginPageState extends State<LoginPage> {
               controller: _nameController,
               decoration: const InputDecoration(
                 labelText: 'Name',
+                border: OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 20),
